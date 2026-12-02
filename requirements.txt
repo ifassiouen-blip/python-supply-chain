@@ -1,0 +1,11 @@
+pandas==3.0.5
+numpy==2.5.3
+scipy==1.18.1
+matplotlib==3.11.2
+statsmodels==0.15.0
+openpyxl==3.1.5
+PuLP==4.3.1
+highspy==1.16.0
+networkx==3.7
+simpy==4.1.2
+jupyterlab
