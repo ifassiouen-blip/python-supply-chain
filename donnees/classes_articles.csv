@@ -1,0 +1,501 @@
+reference,abc,xyz,valeur_eur,cv,adi,cv2,profil,politique
+HP-0264,A,X,333452.46194214874,0.22957881771923855,1.0,0.05270643354536336,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0355,A,X,227664.56612603308,0.2138492152195488,1.0,0.04573148685001688,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0027,A,X,111994.94727272728,0.3968891777451148,1.0,0.1575210194111933,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0221,A,X,102179.88487603306,0.428524288873192,1.0,0.18363306615427494,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0249,A,X,77792.56497933886,0.3851530592654148,1.0,0.14834287906150817,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0115,A,X,65524.53691115703,0.3563670193777645,1.0,0.12699745250019207,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0212,A,X,62152.62035123967,0.2338345965445832,1.0,0.054678618541167984,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0065,A,X,60746.20661157025,0.27360972160265734,1.0,0.07486227975548365,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0177,A,X,56895.85783057852,0.32832247348452853,1.0,0.10779564659499893,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0274,A,X,53594.58645661157,0.42327045164976096,1.0,0.17915787523979262,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0207,A,X,52884.25570247934,0.447716752044266,1.0097087378640777,0.18883194478365317,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0075,A,X,51312.694628099176,0.2746675882794073,1.0,0.07544228405122604,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0360,A,Y,50084.971652892564,0.6325009172045066,1.0721649484536082,0.30538326499075913,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0467,A,Y,49649.685216942155,0.5028946795930371,1.0,0.25290305876298347,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0338,A,X,48580.227179752066,0.47456425605608415,1.0097087378640777,0.2133571135900202,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0170,A,X,47699.29549586777,0.26877120989663456,1.0,0.07223796326930076,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0009,A,X,47195.73347107438,0.3005950258632999,1.0,0.09035736957375796,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0102,A,X,44162.045454545456,0.35819744359393896,1.0,0.12830540859723305,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0041,A,X,37423.35400826447,0.4993165457360923,1.0,0.24931701284582322,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0203,A,X,35480.3145661157,0.33150161219637686,1.0,0.10989331888879707,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0129,A,X,33418.785206611574,0.31570921372272276,1.0,0.09967230762941984,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0044,A,X,33360.11881198347,0.3270706456296666,1.0,0.10697520723260694,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0138,A,X,33004.67421487603,0.44793467298835826,1.0097087378640777,0.1890252674679437,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0368,A,X,32324.423760330577,0.37568112129293596,1.0,0.14113630489591758,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0090,A,X,31106.757737603308,0.35119288459760634,1.0,0.1233364421919876,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0268,A,X,30939.2508677686,0.37121397233806025,1.0,0.13779981325900217,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0297,A,X,30364.148140495872,0.2805377179980908,1.0,0.07870141121957634,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0175,A,X,28055.04870867769,0.29928288996422325,1.0,0.08957024822533736,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0137,A,Y,28013.004710743804,0.5505519568214263,1.04,0.25271266742377446,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0500,A,X,25266.87811983471,0.38969407613564566,1.0,0.1518614729752144,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0247,A,Y,25033.007438016528,0.5575637786503874,1.0097087378640777,0.29820753286442486,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0301,A,X,25030.899452479338,0.4225970975916647,1.0,0.17858830689289906,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0490,A,Y,24872.493646694213,0.5628865313212441,1.0196078431372548,0.29138614093281007,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0063,A,X,24793.87936983471,0.47260767895180805,1.0,0.22335801820421528,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0434,A,X,24790.292272727274,0.3150452526414106,1.0,0.09925351121189023,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0237,A,Y,24233.61806818182,0.6170192422683786,1.0297029702970297,0.3407026845930867,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0166,A,X,23812.539152892565,0.4910579254031767,1.0097087378640777,0.22913211261618996,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0149,A,X,23518.62861570248,0.39332551444349584,1.0,0.1547049603122406,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0036,A,X,23422.3354338843,0.3197221948207404,1.0,0.1022222818609915,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0211,A,X,23230.750237603308,0.45990262470553217,1.0,0.21151042421103758,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0215,A,X,22464.32392561984,0.4112353262680701,1.0,0.16911449357080613,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0131,A,X,22373.13216942149,0.4467888955861595,1.0,0.1996203172191002,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0343,A,X,22130.829545454548,0.3589421471192628,1.0,0.12883946497858642,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0406,A,X,21982.943543388432,0.35545810770745456,1.0,0.12635046633496436,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0460,A,Y,21886.383719008263,0.6349136141303997,1.0721649484536082,0.3082373324542773,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0408,A,Y,21783.177954545456,0.6247495700341895,1.0196078431372548,0.36345773955221583,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0390,A,X,21588.176714876034,0.39298623237318,1.0,0.15443817883486702,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0290,A,Y,21519.533863636363,0.6111391531016725,1.04,0.32041550526291435,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0259,A,Y,21486.5959607438,0.6580071114040978,1.0,0.43297335865836484,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0034,A,X,21437.166466942148,0.32367290822886086,1.0,0.10476415152132862,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0056,A,X,21223.138016528927,0.4866911955348146,1.0097087378640777,0.22490320123258917,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0267,A,Y,21134.0441838843,0.644127135039068,1.0505050505050506,0.3465789142415861,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0146,A,X,21115.796776859508,0.490427901208801,1.0097087378640777,0.22851964083512133,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0228,A,Y,20687.055661157025,0.6648735542709759,1.0297029702970297,0.40029442611696964,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0205,A,X,20528.378181818185,0.39125376004332896,1.0,0.1530795047480429,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0184,A,X,20299.327190082648,0.36464096609496127,1.0,0.1329630341546667,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0440,A,X,19815.869008264464,0.4310849448014655,1.0,0.18583422963448254,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0298,A,X,19509.28540289256,0.2924789928523107,1.0,0.08554396125990202,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0073,A,X,19399.86133264463,0.4058192385025226,1.0,0.16468925433876733,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0105,A,X,18845.57181818182,0.3568100985691421,1.0,0.12731344644092088,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0433,A,X,18551.30408057851,0.22205341153959438,1.0,0.049307717576372465,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0389,A,X,18267.76744834711,0.4530663355149386,1.0097087378640777,0.19360487424086217,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0409,A,Y,17673.189752066115,0.5586287020385635,1.0097087378640777,0.2993848739004395,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0038,A,X,17379.31443181818,0.38113015389046245,1.0,0.14526019420456754,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0282,A,X,17263.023057851242,0.43915789141273776,1.0,0.19285965359008186,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0121,A,Y,16824.189772727274,0.5162211990283964,1.0,0.2664843263263152,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0040,A,X,16223.21265495868,0.3767334635006168,1.0,0.14192810252117058,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0232,A,X,16171.217355371902,0.4321795539630668,1.0,0.18677916686371532,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0401,A,X,15904.776033057851,0.22429740280271085,1.0,0.05030932490404153,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0229,A,X,15613.541983471076,0.34355457898173447,1.0,0.11802974873931683,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0349,A,Y,15553.914669421489,0.5112457655520162,1.0,0.261372232794867,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0158,A,Y,15277.14472107438,0.7220902226431721,1.0612244897959184,0.4333378502640834,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0165,A,X,14997.305867768597,0.4627732490057611,1.0,0.21415907999534817,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0342,A,X,14931.983471074382,0.41657182810777454,1.0,0.1735320879730533,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0262,A,X,14880.239721074382,0.4141673635940064,1.0097087378640777,0.16019159559403903,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0159,A,Y,14873.754772727272,0.5201993376480902,1.0,0.27060735088951177,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0427,A,Y,14849.450051652895,0.5285630656767782,1.04,0.22988789693305367,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0461,A,X,14407.371776859505,0.4822334801086913,1.0,0.2325491293377397,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0144,A,Y,14229.02311983471,0.5092957468574826,1.0,0.25938215776712087,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0286,A,X,14107.766157024793,0.3471652487457385,1.0,0.12052370993669054,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0116,A,X,14051.061849173553,0.40364884021187003,1.0,0.1629323862043878,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0359,A,Y,13797.132603305785,0.5374037901833706,1.0297029702970297,0.25141827272625583,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0489,A,X,13678.260330578514,0.36567527531190874,1.0,0.13371840697444026,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0201,A,X,13563.166332644627,0.3884668998357401,1.0,0.15090653226799094,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0086,A,Y,13492.596611570247,0.6888188201774046,1.0947368421052632,0.3463512694033489,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0302,A,X,13430.755661157027,0.48617675598206733,1.0,0.23636783805724665,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0323,A,Y,13400.026363636363,0.7302548437186113,1.0721649484536082,0.4297187289045689,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0117,A,X,13283.146363636364,0.3157119370855531,1.0,0.09967402721831228,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0413,A,Y,13180.876363636366,0.8871355861777042,1.3506493506493507,0.32164884868421056,intermittent,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0014,A,X,13099.193181818184,0.3828052825405355,1.0,0.14653988434093929,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0061,A,Y,12838.688429752066,0.612211874150645,1.0833333333333333,0.2685196957408097,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0485,A,X,12806.761756198346,0.4531847130752489,1.0,0.20537638416509565,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0012,A,Y,12643.148873966942,0.6553469958917133,1.0612244897959184,0.3466556401572423,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0370,A,X,12603.388946280991,0.327791368189348,1.0,0.10744718105944472,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0340,A,Y,12434.93625,0.6891721651248226,1.0721649484536082,0.37529170366322884,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0278,A,X,12248.52291322314,0.3748231440187935,1.0,0.14049238929213323,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0098,A,Y,12215.942210743802,0.6527485422186443,1.1063829787234043,0.2883217781071116,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0253,A,Y,12197.418099173556,0.6005186446768666,1.0196078431372548,0.3343337623091724,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0422,A,X,12024.754462809919,0.41732230403323256,1.0,0.1741579054436057,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0103,A,Y,11782.985123966942,0.6853175863603365,1.0947368421052632,0.341952402075727,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0069,A,Y,11774.221136363638,0.6888123848086743,1.04,0.4175411441614626,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0139,A,Y,11747.526694214876,0.5443653010154255,1.0097087378640777,0.2838022328126175,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0248,A,Y,11536.10429752066,0.5841535073486429,1.0097087378640777,0.32827641663680796,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0153,A,X,11351.748636363636,0.2836849566678433,1.0,0.08047715463963621,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0243,A,X,11327.438884297522,0.40371476431620656,1.0,0.16298561092689026,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0364,A,X,11201.457820247933,0.3463819311076961,1.0,0.11998044219789673,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0057,A,X,11182.792840909093,0.2870753080837549,1.0,0.08241223251138277,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0273,A,X,10967.461363636363,0.2375963723382165,1.0,0.05645203614828041,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0345,A,Y,10866.1875,0.7469034506190174,1.0721649484536082,0.4526721655328798,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0291,A,X,10625.273429752067,0.4049404861723143,1.0,0.16397679734147033,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0497,A,Z,10142.016487603307,1.1934785958884937,1.6,0.5146013754939515,sporadique,"suivi individuel, collaboration client/fournisseur, simulation plutôt que formule"
+HP-0119,A,X,9943.62939049587,0.39437693494237436,1.0097087378640777,0.14434252339830034,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0100,A,Y,9747.083636363637,0.7078600944757525,1.0505050505050506,0.4286426974453926,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0053,A,Y,9348.749834710743,0.5555199169370124,1.0196078431372548,0.2833041731494082,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0156,A,X,9161.209555785124,0.3563772559502612,1.0,0.12700474855863794,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0183,A,X,9081.971435950412,0.2842695439487649,1.0,0.08080917361683876,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0475,A,X,8898.184276859505,0.40482663505812616,1.0,0.16388460445248532,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0310,A,Y,8843.930061983472,0.8303632845000936,1.1954022988505748,0.4125300039565657,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0354,A,Y,8811.882644628098,0.7000182753239166,1.0505050505050506,0.41812799908035797,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0258,A,Y,8741.750619834711,0.5928591352275936,1.0505050505050506,0.28618041981813563,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0218,A,X,8493.521487603306,0.30208139623859,1.0,0.09125316995345607,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0337,A,X,8480.788047520662,0.42027011294156463,1.0,0.17662696783191545,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0096,A,Y,8379.775795454545,0.661616071604261,1.0612244897959184,0.3544400926767087,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0029,A,Y,8201.884958677687,0.5656273370279843,1.0097087378640777,0.30717820982559696,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0416,A,Y,8112.926962809918,0.50433491852756,1.0,0.25435371004620067,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0254,A,Y,8071.723140495867,0.7556512667446746,1.1304347826086956,0.3891111011437544,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0272,A,Y,7974.916797520661,0.5596852184588211,1.0,0.3132475437612983,régulier,"prévision avec saisonnalité, stock de sécurité calculé, revue mensuelle du paramétrage"
+HP-0322,A,X,7963.717809917355,0.33911350104676274,1.0,0.11499796659219276,régulier,"révision fréquente, prévision statistique, stock de sécurité calculé, suivi hebdomadaire"
+HP-0054,B,X,7873.502066115702,0.2939448705931118,1.0,0.08640358694800128,régulier,"point de commande automatique, revue trimestrielle"
+HP-0366,B,Z,7819.147231404959,1.0571573438473434,1.3866666666666667,0.5263709272876315,sporadique,"méthode de Croston ou simulation, taux de service modéré"
+HP-0206,B,X,7819.1271074380165,0.3957219481784635,1.0,0.15659586027015857,régulier,"point de commande automatique, revue trimestrielle"
+HP-0134,B,X,7687.999338842976,0.4178552865471996,1.0,0.17460304049544229,régulier,"point de commande automatique, revue trimestrielle"
+HP-0326,B,Y,7654.8551652892575,0.7504434772606281,1.1063829787234043,0.41235341041637597,régulier,"point de commande automatique, revue trimestrielle"
+HP-0443,B,Y,7654.402376033058,0.6832519987494197,1.0721649484536082,0.36770828471298433,régulier,"point de commande automatique, revue trimestrielle"
+HP-0419,B,X,7596.475537190083,0.3978614331307884,1.0,0.15829371997288483,régulier,"point de commande automatique, revue trimestrielle"
+HP-0210,B,Y,7505.877438016529,0.6833019483822256,1.0721649484536082,0.36777199387056064,régulier,"point de commande automatique, revue trimestrielle"
+HP-0072,B,X,7427.881973140496,0.33141789026000673,1.0,0.10983781798439386,régulier,"point de commande automatique, revue trimestrielle"
+HP-0316,B,Y,7402.832665289256,0.61575683806144,1.0,0.37915648361942245,régulier,"point de commande automatique, revue trimestrielle"
+HP-0128,B,X,7341.867107438016,0.29789919778145585,1.0,0.08874393203883495,régulier,"point de commande automatique, revue trimestrielle"
+HP-0122,B,Y,7303.6516942148755,0.59698472223577,1.0297029702970297,0.317075480043777,régulier,"point de commande automatique, revue trimestrielle"
+HP-0261,B,Y,7265.149514462811,0.5176355938371912,1.0297029702970297,0.2311578262508964,régulier,"point de commande automatique, revue trimestrielle"
+HP-0294,B,Y,7110.360991735538,0.5551254293236091,1.0097087378640777,0.29552024232054414,régulier,"point de commande automatique, revue trimestrielle"
+HP-0060,B,Y,7083.334504132231,0.649547159757486,1.0612244897959184,0.33951985160346737,régulier,"point de commande automatique, revue trimestrielle"
+HP-0288,B,Z,6911.64688016529,1.1681169390379587,1.5522388059701493,0.5226298709204693,sporadique,"méthode de Croston ou simulation, taux de service modéré"
+HP-0252,B,X,6822.809628099175,0.47540526990296306,1.0,0.22601017065150916,régulier,"point de commande automatique, revue trimestrielle"
+HP-0048,B,X,6623.114473140497,0.4151427217698792,1.0,0.17234347943850334,régulier,"point de commande automatique, revue trimestrielle"
+HP-0136,B,Y,6588.315103305785,0.5864051999972719,1.0097087378640777,0.33088705751205905,régulier,"point de commande automatique, revue trimestrielle"
+HP-0178,B,Y,6518.495,0.7737444824381059,1.118279569892473,0.42905513254915495,régulier,"point de commande automatique, revue trimestrielle"
+HP-0432,B,X,6383.3223140495875,0.43959005954432934,1.0,0.19323942045018702,régulier,"point de commande automatique, revue trimestrielle"
+HP-0447,B,X,6369.758760330579,0.4718036537035485,1.0,0.2225986876480179,régulier,"point de commande automatique, revue trimestrielle"
+HP-0217,B,Y,6366.216942148761,0.6262144030679899,1.0297029702970297,0.3518078588283575,régulier,"point de commande automatique, revue trimestrielle"
+HP-0214,B,Y,6334.0890289256195,0.529755237101236,1.0097087378640777,0.2682586919109351,régulier,"point de commande automatique, revue trimestrielle"
+HP-0050,B,X,6306.2777066115705,0.3910245652485802,1.0,0.15290021062784115,régulier,"point de commande automatique, revue trimestrielle"
+HP-0097,B,X,6289.217613636364,0.35038498710559496,1.0,0.12276963918898798,régulier,"point de commande automatique, revue trimestrielle"
+HP-0179,B,X,6286.702117768596,0.36160451894396184,1.0,0.1307578281206941,régulier,"point de commande automatique, revue trimestrielle"
+HP-0300,B,Y,6163.59375,0.6517442400795015,1.0612244897959184,0.34221555097365414,régulier,"point de commande automatique, revue trimestrielle"
+HP-0263,B,Y,6088.023223140496,0.5101996336284034,1.0097087378640777,0.24811539567930466,régulier,"point de commande automatique, revue trimestrielle"
+HP-0369,B,Z,5975.993099173554,1.2111710598186163,1.6774193548387097,0.4698422517785338,intermittent,"méthode de Croston ou simulation, taux de service modéré"
+HP-0088,B,X,5663.7496280991745,0.42052923454867147,1.0,0.17684483711009183,régulier,"point de commande automatique, revue trimestrielle"
+HP-0118,B,X,5614.043429752066,0.4591500344684296,1.0,0.21081875415236015,régulier,"point de commande automatique, revue trimestrielle"
+HP-0375,B,Y,5548.580165289257,0.5853315456482376,1.0097087378640777,0.329640996346851,régulier,"point de commande automatique, revue trimestrielle"
+HP-0169,B,X,5523.8629028925625,0.3137858736841991,1.0,0.09846157452375615,régulier,"point de commande automatique, revue trimestrielle"
+HP-0444,B,Z,5516.029648760331,1.01534901250412,1.223529411764706,0.6595553155099467,erratique,"méthode de Croston ou simulation, taux de service modéré"
+HP-0472,B,Z,5411.369927685951,1.2642309814540897,1.7627118644067796,0.4733283017589097,intermittent,"méthode de Croston ou simulation, taux de service modéré"
+HP-0296,B,Y,5400.040134297521,0.9786985674379723,1.3333333333333333,0.46747384028738953,intermittent,"point de commande automatique, revue trimestrielle"
+HP-0226,B,X,5391.074907024793,0.4984579235836981,1.0,0.24846030158337204,régulier,"point de commande automatique, revue trimestrielle"
+HP-0161,B,Y,5305.105320247934,0.788101803825789,1.1685393258426966,0.3865234821474267,régulier,"point de commande automatique, revue trimestrielle"
+HP-0376,B,X,5288.830061983472,0.3792082442027554,1.0,0.14379889247133656,régulier,"point de commande automatique, revue trimestrielle"
+HP-0453,B,Y,5249.497768595041,0.587380334619958,1.0097087378640777,0.3320207575297801,régulier,"point de commande automatique, revue trimestrielle"
+HP-0450,B,Y,5238.605671487603,0.7369113645266645,1.1304347826086956,0.3643366128489632,régulier,"point de commande automatique, revue trimestrielle"
+HP-0281,B,Y,5137.321745867769,0.688105637544723,1.0505050505050506,0.4023790698294033,régulier,"point de commande automatique, revue trimestrielle"
+HP-0331,B,Y,5119.597561983471,0.6193485857538055,1.0297029702970297,0.3435003419531117,régulier,"point de commande automatique, revue trimestrielle"
+HP-0188,B,Y,5103.438016528926,0.7252987332314763,1.0947368421052632,0.39351728723404256,régulier,"point de commande automatique, revue trimestrielle"
+HP-0426,B,Y,5039.826157024793,0.6117386055437642,1.04,0.3211206416588292,régulier,"point de commande automatique, revue trimestrielle"
+HP-0479,B,Y,5036.374896694215,0.8586584747002832,1.1685393258426966,0.4861182104257905,régulier,"point de commande automatique, revue trimestrielle"
+HP-0008,B,Y,5029.130268595042,0.8892102991872384,1.2682926829268293,0.4109106618360891,régulier,"point de commande automatique, revue trimestrielle"
+HP-0125,B,Y,5024.149586776859,0.5023901033430281,1.0097087378640777,0.24028284418998933,régulier,"point de commande automatique, revue trimestrielle"
+HP-0404,B,Y,4976.199204545454,0.676432137162238,1.0297029702970297,0.4153551432893906,régulier,"point de commande automatique, revue trimestrielle"
+HP-0051,B,Z,4909.563719008265,1.0912011212845818,1.3164556962025316,0.663810179103855,erratique,"méthode de Croston ou simulation, taux de service modéré"
+HP-0350,B,Y,4874.412179752067,0.8481035244576421,1.1818181818181819,0.45408294278073336,régulier,"point de commande automatique, revue trimestrielle"
+HP-0244,B,Y,4834.189400826446,0.6778790738628666,1.0947368421052632,0.332681232738352,régulier,"point de commande automatique, revue trimestrielle"
+HP-0358,B,Y,4758.1107438016525,0.8146762520836531,1.1304347826086956,0.4712087912087913,régulier,"point de commande automatique, revue trimestrielle"
+HP-0180,B,X,4752.551497933884,0.49504115013323274,1.0,0.24506574032523387,régulier,"point de commande automatique, revue trimestrielle"
+HP-0283,B,Y,4727.617902892563,0.7019428902802073,1.0833333333333333,0.37745747220553466,régulier,"point de commande automatique, revue trimestrielle"
+HP-0230,B,Z,4694.519008264463,1.2958942716605182,1.9622641509433962,0.36407418536324787,intermittent,"méthode de Croston ou simulation, taux de service modéré"
+HP-0420,B,X,4692.687727272728,0.480324264180206,1.0097087378640777,0.21880490652292414,régulier,"point de commande automatique, revue trimestrielle"
+HP-0325,B,Y,4681.991838842976,0.6988261843495098,1.0612244897959184,0.40217016165518005,régulier,"point de commande automatique, revue trimestrielle"
+HP-0151,B,Z,4656.384090909091,1.2187520895165156,1.7627118644067796,0.40878811627244227,intermittent,"méthode de Croston ou simulation, taux de service modéré"
+HP-0124,B,Y,4642.438181818182,0.5726747908850999,1.0,0.32795641611529286,régulier,"point de commande automatique, revue trimestrielle"
+HP-0492,B,Y,4629.709772727273,0.5746770989692981,1.0505050505050506,0.26596290608568446,régulier,"point de commande automatique, revue trimestrielle"
+HP-0365,B,Y,4586.724979338843,0.6262204133757099,1.0,0.392152006128445,régulier,"point de commande automatique, revue trimestrielle"
+HP-0126,B,Z,4529.024535123966,1.1808324962306809,1.5522388059701493,0.5419756079311636,sporadique,"méthode de Croston ou simulation, taux de service modéré"
+HP-0104,B,Y,4404.099979338844,0.5223349141481838,1.0196078431372548,0.24821673606123992,régulier,"point de commande automatique, revue trimestrielle"
+HP-0271,B,Y,4398.540733471074,0.5347124046844844,1.0,0.2859173557234639,régulier,"point de commande automatique, revue trimestrielle"
+HP-0463,B,Y,4393.655640495868,0.5995971753324557,1.0505050505050506,0.29383270113561083,régulier,"point de commande automatique, revue trimestrielle"
+HP-0498,B,Y,4390.923811983471,0.8400649507146182,1.2530120481927711,0.36021150255946993,régulier,"point de commande automatique, revue trimestrielle"
+HP-0486,B,X,4367.635351239669,0.4806086795854896,1.0,0.2309847028929079,régulier,"point de commande automatique, revue trimestrielle"
+HP-0324,B,Y,4363.781611570248,0.5524177556627625,1.0,0.3051653767714835,régulier,"point de commande automatique, revue trimestrielle"
+HP-0202,B,Y,4357.990940082645,0.8452080463739308,1.0833333333333333,0.5822257458131715,erratique,"point de commande automatique, revue trimestrielle"
+HP-0133,B,X,4309.658202479339,0.39496196855326765,1.0,0.15599495660347237,régulier,"point de commande automatique, revue trimestrielle"
+HP-0295,B,X,4298.046673553719,0.3948837620517426,1.0,0.15593318553213725,régulier,"point de commande automatique, revue trimestrielle"
+HP-0025,B,Z,4243.898109504133,2.143330187669841,3.8518518518518516,0.4577388491294461,intermittent,"méthode de Croston ou simulation, taux de service modéré"
+HP-0250,B,X,4201.381198347108,0.4946247880732381,1.0,0.24465368097649567,régulier,"point de commande automatique, revue trimestrielle"
+HP-0435,B,X,4191.37958677686,0.4956671542754125,1.0,0.24568592782748538,régulier,"point de commande automatique, revue trimestrielle"
+HP-0085,B,X,4171.3813946281,0.43422672569547555,1.0,0.18855284930821373,régulier,"point de commande automatique, revue trimestrielle"
+HP-0087,B,X,4122.706549586777,0.3663879603496623,1.0,0.13424013748918567,régulier,"point de commande automatique, revue trimestrielle"
+HP-0213,B,Y,4112.050909090909,0.666155976163064,1.0721649484536082,0.3461764450587238,régulier,"point de commande automatique, revue trimestrielle"
+HP-0216,B,Y,4072.844390495868,0.9259997278277721,1.2380952380952381,0.49955638147770814,erratique,"point de commande automatique, revue trimestrielle"
+HP-0457,B,Z,4019.802644628099,1.0179085219027526,1.5072463768115942,0.3493521888231793,intermittent,"méthode de Croston ou simulation, taux de service modéré"
+HP-0452,B,Z,3953.3633677685957,1.222472297454289,1.5072463768115942,0.6549219617363744,sporadique,"méthode de Croston ou simulation, taux de service modéré"
+HP-0465,B,X,3941.6914669421485,0.48338879904387466,1.0097087378640777,0.22173011710712306,régulier,"point de commande automatique, revue trimestrielle"
+HP-0417,B,Y,3850.504741735537,0.5633105431043522,1.04,0.2663826981087648,régulier,"point de commande automatique, revue trimestrielle"
+HP-0020,B,Y,3823.855578512397,0.7509225975753645,1.0947368421052632,0.4281021459571037,régulier,"point de commande automatique, revue trimestrielle"
+HP-0109,B,Z,3782.11847107438,1.0929175508230475,1.5072463768115942,0.454918612213352,intermittent,"méthode de Croston ou simulation, taux de service modéré"
+HP-0449,B,Y,3778.8432954545456,0.8777347258640013,1.1555555555555554,0.5315886006689169,erratique,"point de commande automatique, revue trimestrielle"
+HP-0385,B,Y,3744.325661157025,0.7380751341178795,1.0947368421052632,0.41061168198106385,régulier,"point de commande automatique, revue trimestrielle"
+HP-0388,B,Y,3742.3032024793392,0.6032559986857945,1.0097087378640777,0.3507429133549386,régulier,"point de commande automatique, revue trimestrielle"
+HP-0123,B,Y,3621.338037190083,0.6144988977520169,1.0,0.37760889533844405,régulier,"point de commande automatique, revue trimestrielle"
+HP-0372,B,Y,3587.5247417355376,0.8196670160055493,1.118279569892473,0.4945643487063545,erratique,"point de commande automatique, revue trimestrielle"
+HP-0046,B,Z,3582.770454545455,1.1889458494858833,1.7049180327868851,0.4144871794871795,intermittent,"méthode de Croston ou simulation, taux de service modéré"
+HP-0280,B,Y,3527.650909090909,0.5472696730716242,1.0196078431372548,0.2743791580493512,régulier,"point de commande automatique, revue trimestrielle"
+HP-0439,B,Y,3498.853512396695,0.684324882126816,1.04,0.4116138834973409,régulier,"point de commande automatique, revue trimestrielle"
+HP-0236,B,Y,3495.1406404958684,0.7075057317961005,1.0947368421052632,0.3702081583572101,régulier,"point de commande automatique, revue trimestrielle"
+HP-0384,B,Y,3435.7850000000003,0.732669016407951,1.0947368421052632,0.4033420482457716,régulier,"point de commande automatique, revue trimestrielle"
+HP-0187,B,Y,3401.1919008264463,0.671268972992047,1.0297029702970297,0.40859551501189073,régulier,"point de commande automatique, revue trimestrielle"
+HP-0143,B,Y,3363.4594628099176,0.6570898823068687,1.0721649484536082,0.33497939716732217,régulier,"point de commande automatique, revue trimestrielle"
+HP-0185,B,X,3363.3588429752067,0.41198283219427345,1.0,0.1697298540228148,régulier,"point de commande automatique, revue trimestrielle"
+HP-0327,B,Z,3338.1636363636367,1.0908267106288512,1.3333333333333333,0.6420779220779219,sporadique,"méthode de Croston ou simulation, taux de service modéré"
+HP-0319,B,Z,3328.423636363637,1.0159148505082682,1.3506493506493507,0.5037172767128955,sporadique,"méthode de Croston ou simulation, taux de service modéré"
+HP-0276,B,Y,3317.491291322314,0.8753170165216909,1.2530120481927711,0.40859065893238916,régulier,"point de commande automatique, revue trimestrielle"
+HP-0378,B,Y,3306.7702479338845,0.8099652659839419,1.1304347826086956,0.46442965782815165,régulier,"point de commande automatique, revue trimestrielle"
+HP-0469,B,Y,3294.7210227272726,0.5971223886690485,1.04,0.30412464274898143,régulier,"point de commande automatique, revue trimestrielle"
+HP-0391,B,Y,3273.4147727272725,0.7235105877024938,1.1304347826086956,0.34700204036011595,régulier,"point de commande automatique, revue trimestrielle"
+HP-0049,B,Y,3252.843047520661,0.5205779539108683,1.0,0.2710014060980263,régulier,"point de commande automatique, revue trimestrielle"
+HP-0186,B,Y,3239.7675,0.6972196147127869,1.0721649484536082,0.38570497107311535,régulier,"point de commande automatique, revue trimestrielle"
+HP-0257,B,Y,3218.6876446280994,0.7593223328743858,1.1428571428571428,0.3788109088634515,régulier,"point de commande automatique, revue trimestrielle"
+HP-0306,B,Y,3200.3144628099176,0.7310942984825977,1.118279569892473,0.37159594256426737,régulier,"point de commande automatique, revue trimestrielle"
+HP-0132,B,Y,3159.684173553719,0.5138372421713215,1.0,0.26402871144222945,régulier,"point de commande automatique, revue trimestrielle"
+HP-0415,B,Z,3149.2800826446282,1.6605064147416169,2.6666666666666665,0.40953947368421056,intermittent,"méthode de Croston ou simulation, taux de service modéré"
+HP-0225,B,Y,3088.2944008264462,0.573629188071378,1.0196078431372548,0.3033628268937339,régulier,"point de commande automatique, revue trimestrielle"
+HP-0190,B,Z,3047.1710743801655,1.0080162384642495,1.2839506172839505,0.5696524838494096,erratique,"méthode de Croston ou simulation, taux de service modéré"
+HP-0058,B,Y,3045.641652892562,0.7184646234707227,1.0721649484536082,0.4137765016508223,régulier,"point de commande automatique, revue trimestrielle"
+HP-0430,B,Y,3017.840392561984,0.8979866844609794,1.2530120481927711,0.4407525189715998,régulier,"point de commande automatique, revue trimestrielle"
+HP-0111,B,Y,2989.57125,0.9980710026527075,1.2093023255813953,0.6503000571856365,erratique,"point de commande automatique, revue trimestrielle"
+HP-0392,B,Z,2970.7,1.2873071525298696,1.9622641509433962,0.35266315920038027,intermittent,"méthode de Croston ou simulation, taux de service modéré"
+HP-0106,B,Y,2968.8938739669425,0.7303082964970349,1.1304347826086956,0.3557554584110272,régulier,"point de commande automatique, revue trimestrielle"
+HP-0351,B,Y,2959.9336776859504,0.5958359368121573,1.04,0.3026484122892441,régulier,"point de commande automatique, revue trimestrielle"
+HP-0428,B,Y,2958.2583574380164,0.7098974877805334,1.0505050505050506,0.4313937045556418,régulier,"point de commande automatique, revue trimestrielle"
+HP-0062,B,Z,2935.281818181818,1.3656648636979052,2.1666666666666665,0.32073149287849495,intermittent,"méthode de Croston ou simulation, taux de service modéré"
+HP-0076,B,Y,2919.5851239669423,0.6969050259012726,1.04,0.42832813488084154,régulier,"point de commande automatique, revue trimestrielle"
+HP-0110,B,Y,2903.2092458677685,0.6138313270851292,1.0297029702970297,0.3368909260466138,régulier,"point de commande automatique, revue trimestrielle"
+HP-0080,B,Y,2869.9594214876033,0.6123953090892215,1.0297029702970297,0.33518034395198526,régulier,"point de commande automatique, revue trimestrielle"
+HP-0155,B,Z,2864.5863223140495,1.1808557404098776,1.6774193548387097,0.42632591995757896,intermittent,"méthode de Croston ou simulation, taux de service modéré"
+HP-0414,B,Y,2815.503966942149,0.8097553171781599,1.2380952380952381,0.3362092387965708,régulier,"point de commande automatique, revue trimestrielle"
+HP-0346,B,Y,2794.992613636364,0.6994277236192386,1.0721649484536082,0.3885833636707763,régulier,"point de commande automatique, revue trimestrielle"
+HP-0423,B,X,2786.66632231405,0.48463659395893927,1.0,0.23487262820412172,régulier,"point de commande automatique, revue trimestrielle"
+HP-0224,B,Z,2775.1755371900827,1.3599685890147597,1.6774193548387097,0.699428290813852,sporadique,"méthode de Croston ou simulation, taux de service modéré"
+HP-0379,B,Z,2767.3271900826444,1.1602923412451294,1.5522388059701493,0.5108294483294481,sporadique,"méthode de Croston ou simulation, taux de service modéré"
+HP-0011,B,Z,2762.9451962809917,1.209564944459071,1.8571428571428572,0.3244755244755245,intermittent,"méthode de Croston ou simulation, taux de service modéré"
+HP-0141,B,Y,2739.1938842975205,0.8855291186514078,1.1304347826086956,0.5779085942718174,erratique,"point de commande automatique, revue trimestrielle"
+HP-0289,B,X,2720.7603305785124,0.4862774821281195,1.0,0.2364657896248636,régulier,"point de commande automatique, revue trimestrielle"
+HP-0394,B,Y,2716.634917355372,0.6768133817700125,1.0196078431372548,0.42993156232351154,régulier,"point de commande automatique, revue trimestrielle"
+HP-0442,B,Y,2706.5025,0.573431865355708,1.0297029702970297,0.2902962950821464,régulier,"point de commande automatique, revue trimestrielle"
+HP-0162,B,Z,2657.963491735537,1.1180229878208439,1.4857142857142858,0.5136547372572218,sporadique,"méthode de Croston ou simulation, taux de service modéré"
+HP-0314,B,Y,2599.8404442148762,0.6498512811264499,1.0297029702970297,0.381108453737188,régulier,"point de commande automatique, revue trimestrielle"
+HP-0499,B,X,2595.9917355371904,0.4534921351541017,1.0,0.20565511664662603,régulier,"point de commande automatique, revue trimestrielle"
+HP-0448,B,X,2587.9622727272726,0.49343757475957645,1.0,0.2434806401846125,régulier,"point de commande automatique, revue trimestrielle"
+HP-0373,B,Y,2579.741632231405,0.7214655997324559,1.0505050505050506,0.447163539791127,régulier,"point de commande automatique, revue trimestrielle"
+HP-0284,B,Z,2555.0897727272727,1.805683294599549,2.888888888888889,0.477188761377127,intermittent,"méthode de Croston ou simulation, taux de service modéré"
+HP-0356,B,Y,2529.391466942149,0.7405180814253705,1.0947368421052632,0.41391425715485314,régulier,"point de commande automatique, revue trimestrielle"
+HP-0445,B,Y,2480.651219008265,0.522973146151266,1.0097087378640777,0.26118697665119917,régulier,"point de commande automatique, revue trimestrielle"
+HP-0191,C,Y,2464.9344008264466,0.6261395500250642,1.0612244897959184,0.3113650765232134,régulier,"commandes groupées, gestion simplifiée"
+HP-0021,C,Y,2421.290547520661,0.996934878315485,1.3,0.5330653330461902,erratique,"commandes groupées, gestion simplifiée"
+HP-0092,C,X,2409.965785123967,0.4788429510279371,1.0,0.22929057174914338,régulier,"commandes groupées, gestion simplifiée"
+HP-0333,C,X,2406.071797520661,0.3076664603230197,1.0,0.09465865080769616,régulier,"commandes groupées, gestion simplifiée"
+HP-0204,C,Y,2333.333719008265,0.524210806133604,1.0196078431372548,0.25014255542797686,régulier,"commandes groupées, gestion simplifiée"
+HP-0471,C,Z,2309.6578719008266,1.1683491277428586,1.6507936507936507,0.43156759731492084,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0402,C,Y,2292.7134917355374,0.83408901290202,1.1555555555555554,0.46683466116429406,régulier,"commandes groupées, gestion simplifiée"
+HP-0198,C,Y,2285.43867768595,0.7265134605325524,1.0505050505050506,0.4541247461995002,régulier,"commandes groupées, gestion simplifiée"
+HP-0270,C,Y,2240.602479338843,0.6515232144894408,1.04,0.36946477906768627,régulier,"commandes groupées, gestion simplifiée"
+HP-0315,C,Y,2173.3129648760328,0.561810097163146,1.04,0.26475881488021613,régulier,"commandes groupées, gestion simplifiée"
+HP-0026,C,X,2167.8744628099175,0.4722619203503286,1.0,0.22303132141298015,régulier,"commandes groupées, gestion simplifiée"
+HP-0089,C,Z,2152.7412396694212,1.1124400392162948,1.4647887323943662,0.5268363297700033,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0246,C,X,2149.4912190082646,0.39961235564587505,1.0,0.15969003478484536,régulier,"commandes groupées, gestion simplifiée"
+HP-0387,C,Z,2118.2990702479337,2.1207232488389725,3.25,0.700100358422939,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0245,C,Y,2085.6831508264463,0.544908247703099,1.0,0.29692499841486186,régulier,"commandes groupées, gestion simplifiée"
+HP-0200,C,Y,2079.811983471074,0.8584876695379215,1.2530120481927711,0.3852463879668383,régulier,"commandes groupées, gestion simplifiée"
+HP-0494,C,Y,2074.881611570248,0.9943570418603924,1.4444444444444444,0.37545689361079976,intermittent,"commandes groupées, gestion simplifiée"
+HP-0431,C,Z,2065.076208677686,3.4314766611788454,10.4,0.24164643311365472,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0481,C,Y,2038.432076446281,0.6975721398146162,1.0612244897959184,0.4005190621698032,régulier,"commandes groupées, gestion simplifiée"
+HP-0081,C,Y,2020.451311983471,0.510839833282682,1.0297029702970297,0.22436820917010514,régulier,"commandes groupées, gestion simplifiée"
+HP-0362,C,X,2019.440082644628,0.44617226175871927,1.0,0.1990696871628911,régulier,"commandes groupées, gestion simplifiée"
+HP-0466,C,Y,2017.8402272727276,0.6673249386227049,1.0947368421052632,0.31970045505321665,régulier,"commandes groupées, gestion simplifiée"
+HP-0321,C,Y,2011.0886363636366,0.6189626917672,1.0721649484536082,0.28956995630822746,régulier,"commandes groupées, gestion simplifiée"
+HP-0108,C,Y,1991.0652892561986,0.8429424378363926,1.2530120481927711,0.36408597244493207,régulier,"commandes groupées, gestion simplifiée"
+HP-0219,C,Y,1990.8841735537192,0.7563531976185922,1.1304347826086956,0.3900511538995506,régulier,"commandes groupées, gestion simplifiée"
+HP-0147,C,Y,1989.7823863636365,0.6231213096533725,1.04,0.33464132032273364,régulier,"commandes groupées, gestion simplifiée"
+HP-0039,C,Z,1960.939710743802,1.2438295770431191,1.793103448275862,0.4194402329555026,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0082,C,Z,1915.2784297520664,1.3208190350180826,2.122448979591837,0.2911497715816005,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0305,C,Z,1889.9473863636363,3.7072525427045755,11.555555555555555,0.29752066115702486,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0335,C,Y,1886.2194214876035,0.8210814559357393,1.2093023255813953,0.3835127044900801,régulier,"commandes groupées, gestion simplifiée"
+HP-0411,C,Y,1879.82,0.8198759931938722,1.223529411764706,0.3657191481195989,régulier,"commandes groupées, gestion simplifiée"
+HP-0142,C,Z,1858.448347107438,1.2096569360412155,1.625,0.5152507936507936,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0256,C,Z,1847.3298553719007,1.5616415023443597,2.4761904761904763,0.3884955306674478,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0227,C,Y,1816.761549586777,0.8491566129622902,1.2530120481927711,0.3724984157153052,régulier,"commandes groupées, gestion simplifiée"
+HP-0265,C,Z,1799.867479338843,1.2569074717641113,2.0,0.2878484727224223,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0483,C,Z,1780.5283471074379,1.3879175920472218,2.260869565217391,0.2924978518077863,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0231,C,Y,1774.682334710744,0.8163191909626487,1.1685393258426966,0.4253298521547655,régulier,"commandes groupées, gestion simplifiée"
+HP-0093,C,Y,1763.7701136363637,0.9824275266459094,1.368421052631579,0.43502341721468607,intermittent,"commandes groupées, gestion simplifiée"
+HP-0120,C,Z,1735.9436983471076,1.4923114847340941,2.1666666666666665,0.48970063555030546,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0064,C,Z,1727.6023140495868,1.6051982739315067,2.2127659574468086,0.6183352778480343,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0400,C,Y,1720.3979338842978,0.722979290501323,1.0505050505050506,0.44924588629906903,régulier,"commandes groupées, gestion simplifiée"
+HP-0438,C,Y,1705.566570247934,0.8446377811705471,1.2530120481927711,0.366374915391113,régulier,"commandes groupées, gestion simplifiée"
+HP-0410,C,Z,1693.5726859504134,1.8390861766157602,3.1515151515151514,0.3920796904536861,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0487,C,Y,1679.093491735537,0.5242313975537259,1.0097087378640777,0.2624920765764539,régulier,"commandes groupées, gestion simplifiée"
+HP-0352,C,Y,1674.4498863636363,0.6289171405318319,1.0721649484536082,0.3011639420815467,régulier,"commandes groupées, gestion simplifiée"
+HP-0047,C,Y,1663.6986570247932,0.7670692575136563,1.1063829787234043,0.43518087539077,régulier,"commandes groupées, gestion simplifiée"
+HP-0199,C,Z,1620.2510123966945,1.2817072151948106,1.8245614035087718,0.4476390551226047,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0495,C,Y,1589.8336363636363,0.5233031129203596,1.0097087378640777,0.2615289256992234,régulier,"commandes groupées, gestion simplifiée"
+HP-0015,C,Z,1570.4542561983471,1.0873401133566016,1.625,0.3412959310395207,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0269,C,Z,1569.2870661157026,1.6351596733106903,2.6666666666666665,0.3776988547468552,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0307,C,Z,1558.802479338843,1.0853541023592665,1.625,0.3386243386243386,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0013,C,Y,1552.845785123967,0.966055401709519,1.3866666666666667,0.3929479766216698,intermittent,"commandes groupées, gestion simplifiée"
+HP-0033,C,Z,1540.1073140495869,1.3121232623216728,1.7627118644067796,0.5438491738078642,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0004,C,X,1513.0003305785126,0.4437379240317374,1.0,0.19690334522399594,régulier,"commandes groupées, gestion simplifiée"
+HP-0006,C,Z,1493.4297727272728,1.6072733949834332,2.2127659574468086,0.6213838127594701,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0002,C,Z,1441.6256508264464,2.16215943827544,4.333333333333333,0.31223650518583657,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0239,C,Z,1437.9580578512398,1.2859933637992649,1.793103448275862,0.479389159683809,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0381,C,Z,1415.801570247934,1.2323819310654944,1.8571428571428572,0.35472921846286887,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0398,C,Z,1400.5576652892562,1.3386867299865135,1.9259259259259258,0.44910456365244655,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0238,C,Z,1394.9430785123968,6.153805194568213,26.0,0.6412918108419838,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0222,C,Z,1392.6891942148761,1.6878552449246733,2.311111111111111,0.6683700914470146,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0091,C,Z,1381.9128099173554,1.687539856356629,2.736842105263158,0.40661886376172096,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0429,C,Z,1373.762603305785,1.3356901141454967,1.7627118644067796,0.5795136228182205,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0344,C,Z,1355.1831508264463,1.1351380286410016,1.6,0.4291958583917168,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0493,C,Y,1325.6663223140495,0.5432485686715728,1.0097087378640777,0.2825992244238088,régulier,"commandes groupées, gestion simplifiée"
+HP-0070,C,Z,1316.0571280991735,1.5826881947919567,2.4186046511627906,0.44964042759961104,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0353,C,Z,1315.005650826446,1.0420114395575624,1.5072463768115942,0.3824561358247961,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0458,C,Z,1286.28875,1.4964441706513043,2.1666666666666665,0.495466679842529,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0077,C,Z,1275.1551652892563,1.1148175586904518,1.6507936507936507,0.3570588009665912,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0255,C,Y,1265.6214359504133,0.9894588026309111,1.5072463768115942,0.3112750198934932,intermittent,"commandes groupées, gestion simplifiée"
+HP-0455,C,Y,1263.191466942149,0.8661722239228549,1.223529411764706,0.4296550411415276,régulier,"commandes groupées, gestion simplifiée"
+HP-0474,C,Z,1253.1697314049586,1.202233709815037,1.8909090909090909,0.29116651277316097,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0456,C,Z,1247.2834710743803,2.073430834656831,3.7142857142857144,0.43094650205761315,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0176,C,Z,1239.601146694215,2.4819883835240364,4.521739130434782,0.5963489773013579,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0194,C,Y,1230.8925,0.9045948317331479,1.2530120481927711,0.45028240057779434,régulier,"commandes groupées, gestion simplifiée"
+HP-0037,C,Z,1220.2670454545455,1.3374083023051653,2.0392156862745097,0.36626412548490467,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0311,C,Z,1215.6888429752066,2.9943636372747044,7.428571428571429,0.3553846153846154,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0317,C,Y,1190.8357438016528,0.595951501799185,1.0505050505050506,0.2896816326530611,régulier,"commandes groupées, gestion simplifiée"
+HP-0071,C,Z,1159.321611570248,1.2942104445252627,1.7627118644067796,0.5171658144631115,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0313,C,Y,1152.7008264462809,0.8433172658746705,1.1685393258426966,0.46373714100230834,régulier,"commandes groupées, gestion simplifiée"
+HP-0476,C,Z,1131.007190082645,1.1331249639656287,1.6774193548387097,0.36004594701911624,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0424,C,Z,1126.5597933884299,1.9388993791753615,3.586206896551724,0.32836443400889775,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0491,C,Z,1116.3971900826446,1.7269825722905483,2.6666666666666665,0.4953735946671972,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0425,C,Z,1093.2043181818183,1.1639315060615116,1.5757575757575757,0.4935635792778649,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0208,C,Z,1087.826188016529,1.278663451789167,1.7627118644067796,0.49430395913154546,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0083,C,Z,1083.3737603305788,1.5503812713990444,2.6,0.3079170646738213,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0421,C,Y,1073.8148760330578,0.8539346563872388,1.2530120481927711,0.37900871409470244,régulier,"commandes groupées, gestion simplifiée"
+HP-0396,C,Z,1052.9463223140497,1.2375966928873772,1.8571428571428572,0.3617229922773979,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0113,C,Y,1043.7295454545454,0.5749933407333977,1.0297029702970297,0.2920383071130623,régulier,"commandes groupées, gestion simplifiée"
+HP-0403,C,Y,1027.4693801652893,0.9285865554472943,1.368421052631579,0.35956403595210357,intermittent,"commandes groupées, gestion simplifiée"
+HP-0446,C,Z,1023.9074380165291,1.5595756344771488,2.5365853658536586,0.35248611111111106,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0235,C,Z,994.8232747933885,1.1408591385411844,1.5757575757575757,0.4596269500231309,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0380,C,Z,951.9441322314049,1.2454369920486719,1.5757575757575757,0.6188878337026483,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0341,C,Z,949.65,1.2771327108664348,1.8909090909090909,0.3902312075389,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0042,C,Y,941.1576859504132,0.9716919562491239,1.368421052631579,0.41963787854510504,intermittent,"commandes groupées, gestion simplifiée"
+HP-0003,C,Z,940.5187500000001,1.557874397700749,2.6666666666666665,0.2836363636363635,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0095,C,Z,935.2362086776859,1.3853632986597502,2.122448979591837,0.3743522328913275,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0059,C,Z,926.8092975206611,1.0464219101959775,1.5072463768115942,0.3885975073332697,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0318,C,Y,924.6912500000001,0.8735915382219089,1.2380952380952381,0.4232037410829581,régulier,"commandes groupées, gestion simplifiée"
+HP-0399,C,Y,916.8982438016529,0.7636091009775482,1.0947368421052632,0.4456696560099323,régulier,"commandes groupées, gestion simplifiée"
+HP-0287,C,Y,899.9438016528926,0.7184800569487018,1.0947368421052632,0.38451628989361697,régulier,"commandes groupées, gestion simplifiée"
+HP-0107,C,Y,898.972820247934,0.6257800099259727,1.0297029702970297,0.3512795368902891,régulier,"commandes groupées, gestion simplifiée"
+HP-0148,C,Z,897.710041322314,1.1214590982632022,1.625,0.3879556678724212,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0464,C,Z,889.6755475206611,2.185305797616664,4.521739130434782,0.2792748772324156,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0007,C,Y,886.742479338843,0.6897976951991427,1.1063829787234043,0.33332574951463567,régulier,"commandes groupées, gestion simplifiée"
+HP-0468,C,Z,863.5194214876033,1.3645458357359974,1.9622641509433962,0.4580298273155416,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0031,C,Z,859.5348760330579,1.5042454868060215,2.4761904761904763,0.316397540706709,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0150,C,Y,859.0317768595041,0.931465223279149,1.3164556962025316,0.41762783544790455,régulier,"commandes groupées, gestion simplifiée"
+HP-0024,C,Z,854.6850000000002,1.2746171821077636,1.6774193548387097,0.5644862989813121,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0022,C,Y,854.2774896694216,0.5852949914629074,1.04,0.2906723800902067,régulier,"commandes groupées, gestion simplifiée"
+HP-0480,C,Y,832.6140392561985,0.882494253890617,1.3164556962025316,0.34994221598259023,régulier,"commandes groupées, gestion simplifiée"
+HP-0437,C,Y,802.734979338843,0.6311591965528149,1.0721649484536082,0.3038007961635664,régulier,"commandes groupées, gestion simplifiée"
+HP-0181,C,Z,800.0786157024794,1.476304510929088,2.2127659574468086,0.43669887278582925,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0189,C,Z,795.9028925619834,2.336426613525096,3.7142857142857144,0.7516444444444446,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0167,C,Z,795.7620247933884,1.8100833745618095,3.586206896551724,0.19023323615160348,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0010,C,Z,792.5321280991735,1.2707398699988255,1.7627118644067796,0.48275862068965525,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0299,C,Y,785.8157541322314,0.8750571936887044,1.223529411764706,0.44232692143423374,régulier,"commandes groupées, gestion simplifiée"
+HP-0293,C,Z,784.3668285123968,1.841447475851997,3.25,0.35202341531172865,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0285,C,Y,780.7797314049587,0.8024882944518301,1.2839506172839505,0.2790354330708661,régulier,"commandes groupées, gestion simplifiée"
+HP-0328,C,Z,771.6283574380165,1.4773579145782476,2.3636363636363638,0.3454511627906976,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0332,C,Z,769.8775723140496,1.2493941297352018,1.5522388059701493,0.649896157184787,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0174,C,Z,739.4954132231405,1.169210937815823,1.8245614035087718,0.29530423280423274,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0035,C,Y,734.5247933884298,0.5858202723776939,1.0196078431372548,0.3172285867168064,régulier,"commandes groupées, gestion simplifiée"
+HP-0348,C,Y,734.3336157024793,0.7589769255530273,1.0947368421052632,0.4392211851597357,régulier,"commandes groupées, gestion simplifiée"
+HP-0234,C,Z,727.8134504132232,1.8198017620044564,3.1515151515151514,0.36921296296296285,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0363,C,Z,727.0135227272726,1.90005762937737,3.466666666666667,0.33088687523063676,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0308,C,Y,706.3512396694215,0.9998681442496177,1.4246575342465753,0.40242626886145394,intermittent,"commandes groupées, gestion simplifiée"
+HP-0361,C,Z,699.8109504132232,1.9308431681019111,3.0588235294117645,0.550206204052358,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0074,C,Z,696.4150309917355,2.470877332638407,5.2,0.3737916219119225,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0275,C,Z,690.3325619834711,1.0045972904698766,1.368421052631579,0.4673307291666668,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0233,C,Z,688.9842561983472,1.5282157863650716,2.4761904761904763,0.34617955001113826,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0030,C,Z,685.0097727272727,3.1134803993038647,6.933333333333334,0.5667060212514757,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0052,C,Y,680.7082747933885,0.889151014880717,1.223529411764706,0.4626930137134219,régulier,"commandes groupées, gestion simplifiée"
+HP-0336,C,Z,677.6142148760331,1.5052047520660028,2.2127659574468086,0.47610339442755006,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0094,C,Z,661.6307541322313,2.2074341688267194,4.521739130434782,0.3015329973100728,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0383,C,Y,653.7975,0.8392541657302314,1.3333333333333333,0.27672904480744437,intermittent,"commandes groupées, gestion simplifiée"
+HP-0266,C,Z,652.7711776859504,2.794835736875513,5.473684210526316,0.629111111111111,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0028,C,Z,647.0308161157025,1.2695532213117247,1.5757575757575757,0.6575949452319326,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0357,C,Z,643.3380681818181,1.3666632867604285,2.08,0.37765366292198466,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0329,C,Z,612.0603925619835,1.643403505342189,2.810810810810811,0.3159213508251141,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0045,C,Z,609.3587500000001,1.919312230498461,3.3548387096774195,0.3984145724405465,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0079,C,Z,601.304132231405,1.9780347214402731,4.16,0.1790364583333333,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0240,C,Z,599.4929752066116,2.3842525441267277,5.2,0.2894736842105263,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0078,C,Z,584.8527892561983,1.4259169914307472,2.260869565217391,0.3403772839506175,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0154,C,Y,584.8527892561983,0.5415631794160719,1.0297029702970297,0.2557779165221414,régulier,"commandes groupées, gestion simplifiée"
+HP-0019,C,Y,559.5217458677687,0.8510368385611835,1.1428571428571428,0.5082220307063744,erratique,"commandes groupées, gestion simplifiée"
+HP-0017,C,Y,559.3859090909091,0.7057955312814925,1.1954022988505748,0.25214921374076915,régulier,"commandes groupées, gestion simplifiée"
+HP-0140,C,Z,550.5112396694215,1.2657566452838576,1.8245614035087718,0.4251890488338193,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0484,C,Z,542.0138946280991,1.0406698142020525,1.5294117647058822,0.36044935843966847,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0303,C,Z,540.2178305785125,1.3806481053393789,2.0,0.45263473848065394,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0164,C,Z,539.7247933884297,1.5470564549935064,2.5365853658536586,0.33692129629629636,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0043,C,Z,537.5514049586777,2.085168929139159,3.466666666666667,0.5489092188599579,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0242,C,Z,531.4991219008266,2.964995347551699,8.666666666666666,0.13090909090909092,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0418,C,Z,528.6163636363636,1.7401721250119393,2.6,0.5519060064514609,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0135,C,Z,524.6318181818182,1.2576900666544821,1.6774193548387097,0.5387631907751135,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0304,C,Z,523.8570454545454,2.7692561433676044,6.5,0.34380165289256204,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0320,C,Z,523.0621487603306,1.7707092770677293,3.1515151515151514,0.3120888157894735,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0001,C,Z,512.3763223140496,1.89254670176778,3.0588235294117645,0.5013610224794045,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0382,C,Z,496.2570247933884,1.0853541023592665,1.5294117647058822,0.4228855721393034,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0462,C,Z,492.0410537190083,1.3291145092667709,1.8245614035087718,0.5160230732254444,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0436,C,Y,474.1206611570248,0.9691361692824785,1.2682926829268293,0.5283266646147534,erratique,"commandes groupées, gestion simplifiée"
+HP-0163,C,Z,467.90738636363636,1.4692667522475147,2.260869565217391,0.3965773120677804,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0451,C,Y,466.6244834710744,0.7662196217618171,1.0505050505050506,0.5105735728660585,erratique,"commandes groupées, gestion simplifiée"
+HP-0279,C,Z,454.65072314049587,1.924841000949943,3.8518518518518516,0.22040816326530616,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0016,C,Z,446.7269111570248,2.214751416286292,4.521739130434782,0.30894248608534325,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0160,C,Z,444.57867768595037,3.0379817572215777,7.428571428571429,0.39316239316239315,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0397,C,Z,440.9161157024794,2.845747037894506,6.933333333333334,0.32252186588921283,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0454,C,Z,438.3,1.5861674389380411,2.3636363636363638,0.48837209302325585,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0312,C,Z,433.81738636363633,1.497288481894999,2.5365853658536586,0.2762864780574739,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0496,C,Z,415.1373140495868,1.393721367559973,2.1666666666666665,0.35687257968754144,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0386,C,Z,407.49523760330584,1.8927632121326914,3.25,0.41230132606037806,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0339,C,Z,404.08925619834713,2.718651864650023,6.117647058823529,0.38249999999999995,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0220,C,Z,392.8097727272728,1.0892566935727337,1.5072463768115942,0.44959223358764977,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0330,C,Z,387.70834710743804,1.2934075494315551,1.8245614035087718,0.46428571428571425,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0168,C,Z,385.7009814049587,1.2403424089108694,1.8909090909090909,0.34082281727711067,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0470,C,Y,383.61311983471074,0.8164610027738591,1.1685393258426966,0.4255283281620288,régulier,"commandes groupées, gestion simplifiée"
+HP-0055,C,Z,367.4636363636364,1.571221774313756,2.3636363636363638,0.46813953488372095,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0367,C,Z,366.4272520661157,2.0794297650493525,4.16,0.28106243841261314,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0377,C,Z,347.7622727272728,2.523292757244535,6.5,0.1322314049586777,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0347,C,Z,346.1322314049587,1.0290687655700392,1.4246575342465753,0.44418472222222216,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0223,C,Z,340.6786363636364,3.2597110382724117,8.0,0.4771468144044322,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0032,C,Z,326.22962809917357,2.413553960127389,5.473684210526316,0.24983563445101903,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0241,C,Z,324.0763636363637,1.794729595451507,3.3548387096774195,0.25726584022038557,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0292,C,Z,318.83910123966945,1.854514303253246,2.9714285714285715,0.49704142011834307,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0084,C,Z,315.89597107438016,1.607935531562506,2.810810810810811,0.2741604238138579,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0127,C,Z,296.1694524793388,1.816710365147149,2.9714285714285715,0.44942291866451745,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0172,C,Z,287.8381301652893,2.0075370388223965,3.8518518518518516,0.30723714155666826,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0334,C,Z,278.9030888429752,2.237373832548629,4.521739130434782,0.3320051728356226,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0173,C,Z,276.2014462809918,1.0239538824566554,1.625,0.2584380952380952,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0005,C,Z,259.1614772727273,1.844011992237104,3.1515151515151514,0.39795918367346916,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0182,C,Z,252.99851239669422,1.67559197905854,2.9714285714285715,0.28033088235294124,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0412,C,Z,250.76475206611573,1.7283519870844515,2.888888888888889,0.38082056351952565,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0478,C,Z,241.27127066115705,2.284459396807412,4.7272727272727275,0.3194093454239136,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0114,C,Z,229.30254132231408,3.644386559910769,11.555555555555555,0.25295857988165676,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0195,C,Z,225.91165289256202,2.782283293200856,7.428571428571429,0.17948717948717952,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0309,C,Z,221.44413223140498,1.8467113412463385,3.25,0.3581303489137591,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0459,C,Z,220.81022727272727,3.282848656904716,9.454545454545455,0.25816326530612255,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0068,C,Z,218.7877685950413,3.924035964721426,14.857142857142858,0.10937500000000001,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0067,C,Z,203.89100206611573,1.684175040788947,2.9714285714285715,0.2902250466206797,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0023,C,Z,191.93233471074382,1.635954261085251,2.6666666666666665,0.37868958109559603,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0209,C,Z,190.3777582644628,1.4385442169747662,2.4186046511627906,0.2670664804938159,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0171,C,Z,189.99037190082643,2.043515571549738,4.333333333333333,0.1932367149758454,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0277,C,Z,177.97636363636363,3.019138007525735,7.428571428571429,0.3767747404111039,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0130,C,Z,170.22360537190082,1.7427632304175191,2.5365853658536586,0.5945867676542663,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0192,C,Z,159.82454545454547,5.340811908751349,26.0,0.16666666666666666,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0066,C,Z,156.96694214876032,1.6250466759539943,2.9714285714285715,0.22308997563522465,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0099,C,Z,154.4313223140496,4.568075515559877,14.857142857142858,0.5347222222222222,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0477,C,Z,148.11239669421488,3.3303182156478317,8.0,0.5395507812499998,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0405,C,Z,137.35613636363635,2.390055656869407,5.473684210526316,0.22827758554402153,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0393,C,Z,136.36,1.6189772692322686,2.5365853658536586,0.42804857480182157,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0473,C,Z,136.33987603305786,1.8779538544947398,3.25,0.3947354838709678,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0145,C,Z,125.29181818181819,2.4579591181625875,5.2,0.36102653327533707,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0371,C,Z,119.53636363636366,2.090942092682496,4.16,0.29296875000000006,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0395,C,Z,113.27277892561985,4.471267494761271,20.8,0.0,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0196,C,Z,106.80292355371903,3.0189568746762463,8.0,0.27441713925645883,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0018,C,Z,105.08735537190083,4.7501472973104955,17.333333333333332,0.4163265306122448,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0101,C,Z,101.82727272727273,3.770503816352158,13.0,0.18285714285714286,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0157,C,Z,96.29318181818181,3.5882966129969263,9.454545454545455,0.5000000000000001,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0260,C,Z,93.81793388429753,2.327972745379475,5.777777777777778,0.10804321728691474,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0193,C,Z,86.61858471074379,5.3672956765079,20.8,0.5246913580246916,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0488,C,Z,81.25051652892563,3.526250249731427,10.4,0.3114186851211073,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0374,C,Z,65.17146694214877,2.96662887604175,8.0,0.23241061130334484,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0197,C,Z,57.856404958677686,1.9882009213889613,3.7142857142857144,0.3352236925015753,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0407,C,Z,31.876363636363635,3.1366226532594026,6.933333333333334,0.5888429752066118,sporadique,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0112,C,Z,24.918502066115707,10.198039027185567,,,insuffisant,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0152,C,Z,20.78302685950413,3.640174307910172,13.0,0.09876543209876545,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0482,C,Z,12.758595041322314,6.194266061353432,34.666666666666664,0.18749999999999997,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0251,C,Z,7.566611570247933,6.1942660613534315,34.666666666666664,0.18749999999999997,intermittent,commande à la demande ou stock minimal ; envisager le déréférencement
+HP-0441,C,Z,4.517830578512397,10.19803902718557,,,insuffisant,commande à la demande ou stock minimal ; envisager le déréférencement

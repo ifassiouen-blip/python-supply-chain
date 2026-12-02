@@ -1,0 +1,6 @@
+fournisseur,pays,union_europeenne,capacite_mensuelle,transport_eur_unite,delai_jours,frais_fixes_mensuels_eur
+F01-Lyon (FR),FR,True,3500,0.2,3,1200
+F02-Turin (IT),IT,True,7000,0.65,6,1800
+F03-Valence (ES),ES,True,5500,0.75,8,1800
+F04-Tanger (MA),MA,False,4500,1.4,12,2500
+F05-Istanbul (TR),TR,False,6000,1.8,21,3000
